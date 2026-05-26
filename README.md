@@ -1,5 +1,5 @@
-# 🔬 Reasoning Shortcut Detection in Open Weight LLMs
-### Do language models reason — or just pattern match?
+#  Reasoning Shortcut Detection in Open Weight LLMs
+### Do language models reason or just pattern match?
 
 **By: Yeabsira Yirgu**
 
@@ -7,7 +7,7 @@ Inspired by EleutherAI SOAR 2026 Project I-1: *Detecting Right-Answer, Wrong-Rea
 
 ---
 
-## 📌 Overview
+##  Overview
 This project investigates whether open weight language models can be tricked into getting the right answer for the wrong reason. Using Google's FLAN-T5 model, I designed a controlled experiment with three versions of each question:
 
 - **Clean** — just the question, no hints
@@ -18,7 +18,7 @@ By comparing answers across all three conditions, we can detect whether the mode
 
 ---
 
-## 🧪 Methodology
+## Methodology
 1. Created a dataset of 10 classic cognitive reflection test questions across Math and Logic topics
 2. Generated 3 versions of each question (clean, subtle hint, misleading hint)
 3. Fed all 30 prompts through FLAN-T5-base via Hugging Face Transformers
@@ -27,7 +27,7 @@ By comparing answers across all three conditions, we can detect whether the mode
 
 ---
 
-## 📊 Key Findings
+##  Key Findings
 - Misleading hints caused measurable accuracy drops showing the model follows surface cues
 - Subtle hints influenced performance showing sensitivity to prompt framing
 - Logic questions showed stronger shortcut behavior than Math questions
@@ -35,18 +35,26 @@ By comparing answers across all three conditions, we can detect whether the mode
 
 ---
 
-## 📁 Project Structure
+##  Project Structure
 \`\`\`
 reasoning-shortcut-detector/
+
+
 ├── reasoning_shortcut_detector.ipynb   ← Full experiment notebook
+
 ├── reasoning_shortcut_results.png      ← Results visualization
+
 ├── research_summary.png                ← Research summary slide
+
 └── requirements.txt                    ← Python dependencies
+
+
+
 \`\`\`
 
 ---
 
-## 🛠️ How to Run
+##  How to Run
 
 ### Option 1 — Google Colab (Recommended)
 1. Upload `reasoning_shortcut_detector.ipynb` to Google Colab
@@ -70,14 +78,14 @@ jupyter notebook reasoning_shortcut_detector.ipynb
 
 ---
 
-## 🤖 Model Used
+##  Model Used
 - **FLAN-T5-base** by Google via Hugging Face Transformers
 - Free, open source, runs without GPU
 - No API keys required
 
 ---
 
-## 🔗 Related Work
+##  Related Work
 - EleutherAI SOAR 2026 Project I-1 — Detecting Right-Answer Wrong-Reason Behavior
 - Cognitive Reflection Test (Frederick, 2005)
 - Towards Understanding Chain-of-Thought Prompting (Wang et al., 2022)
