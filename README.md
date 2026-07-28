@@ -91,5 +91,6 @@ jupyter notebook reasoning_shortcut_detector.ipynb
 - Towards Understanding Chain-of-Thought Prompting (Wang et al., 2022)
 
 ---
+Built in 2026
 
 *Built with Python · Hugging Face Transformers · pandas · matplotlib*
